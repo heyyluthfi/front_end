@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Unic'o – Belanja Pintar untuk Hidup Lebih Baik</title>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="wrap"><span>🚚 Gratis ongkir min. belanja Rp500.000</span><span>🛡️ Retur mudah 30 hari</span><span>🔒
+        Pembayaran aman</span></div>
+  </div>
+
+  <header class="main">
+    <div class="wrap">
+      <a class="logo" href="#home"><span style="font-size:30px">🛍️</span><span>Unic'o<small>LIVE
+            BETTER</small></span></a>
+      <form class="search" onsubmit="event.preventDefault();toast('Mencari “'+this.q.value+'”…')"><input name="q"
+          placeholder="Cari produk, merek, dan lainnya…" aria-label="Cari produk"><button aria-label="Cari">🔍</button>
+      </form>
+      <div class="icons">
+        <button>👤<span>Akun</span></button>
+        <button>♡<span>Favorit</span><span class="n" id="wc">3</span></button>
+        <button>🛒<span>Keranjang</span><span class="n" id="cc">2</span></button>
+      </div>
+    </div>
+    <nav>
+      <div class="wrap"><button class="allcat">☰ &nbsp;Semua Kategori</button><a class="on" href="#home">Beranda</a><a
+          href="#produk">Belanja</a><a href="#produk">Promo</a><a href="#produk">Produk Baru</a><a
+          href="#produk">Merek</a><a href="#ulasan">Inspirasi</a><a href="#produk">Lacak Pesanan</a></div>
+    </nav>
+  </header>
+
+  <main class="wrap" id="home">
+    <section class="hero">
+      <div class="txt">
+        <h1>Tingkatkan Keseharian Anda</h1>
+        <p>Temukan produk berkualitas di semua kategori, dipilih sesuai gaya hidup Anda.</p>
+        <a class="btn" href="#produk">Belanja Sekarang →</a>
+        <div class="trust"><span>🛡️ Kualitas premium</span><span>🏷️ Harga terbaik</span><span>👥 Dipercaya 10 rb+
+            pelanggan</span></div>
+      </div>
+      <div class="art" aria-hidden="true"><i>🧳</i><i>👟</i><i>⌚</i><i>🪴</i>
+        <div class="badge"><small>OBRAL AKHIR TAHUN</small><b>40%</b><small>Hingga diskon</small></div>
+      </div>
+    </section>
+
+    <section class="cats" aria-label="Kategori">
+      <a class="cat" href="#produk">
+        <div style="background:#dfe8f4">📺</div>Elektronik
+      </a>
+      <a class="cat" href="#produk">
+        <div style="background:#f7ddd5">👗</div>Fashion
+      </a>
+      <a class="cat" href="#produk">
+        <div style="background:#f6e6cc">🏠</div>Rumah &amp; Living
+      </a>
+      <a class="cat" href="#produk">
+        <div style="background:#f6d8de">💄</div>Kecantikan
+      </a>
+      <a class="cat" href="#produk">
+        <div style="background:#d8e6f0">⚽</div>Olahraga
+      </a>
+      <a class="cat" href="#produk">
+        <div style="background:#f7ddd5">🧸</div>Mainan &amp; Anak
+      </a>
+      <a class="cat" href="#produk">
+        <div style="background:#e8dcef">📚</div>Buku
+      </a>
+      <a class="cat" href="#produk">
+        <div style="background:#f3e3cf">🐾</div>Kebutuhan Hewan
+      </a>
+      <a class="cat" href="#produk">
+        <div style="background:var(--card)">⋮⋮</div>Lihat Semua
+      </a>
+    </section>
+
+    <section class="panel" id="produk" style="position:relative">
+      <div class="ph">
+        <h2>Pilihan Untuk Anda ✨</h2><a href="#produk">Lihat Semua Promo →</a>
+      </div>
+      <div class="rail" id="rail"></div>
+      <button class="next" aria-label="Berikutnya" onclick="rail.scrollBy({left:rail.clientWidth*.8})">›</button>
+    </section>
+
+    <section class="promos">
+      <div class="promo" style="background:#dfe6c8">
+        <div><small>Produk Baru</small>
+          <h3>Gaya Terbaru<br>Baru Tiba</h3><a href="#produk">Belanja →</a>
+        </div><span>👜</span>
+      </div>
+      <div class="promo" style="background:#f2e1c8">
+        <div><small>Segarkan Rumah</small>
+          <h3>Buat Ruangmu<br>Lebih Nyaman</h3><a href="#produk">Belanja →</a>
+        </div><span>🛋️</span>
+      </div>
+      <div class="promo" style="background:#d6e6f2">
+        <div><small>Teknologi Esensial</small>
+          <h3>Upgrade Gaya<br>Hidupmu</h3><a href="#produk">Belanja →</a>
+        </div><span>⌚</span>
+      </div>
+    </section>
+
+    <section class="panel" id="ulasan">
+      <div class="ph">
+        <h2>Dipercaya Ribuan Pelanggan ♥</h2><span><b>4,8/5</b> rating rata-rata <span class="stars">★★★★★</span></span>
+      </div>
+      <div class="reviews">
+        <div class="rev">
+          <div class="av">👩</div>
+          <div><b>Sarah J. <i>✔</i></b>
+            <div class="stars">★★★★★</div>
+            <p>Kualitasnya bagus dan pengirimannya cepat! Viva sekarang jadi toko andalan saya untuk semua kebutuhan.
+            </p>
+          </div>
+        </div>
+        <div class="rev">
+          <div class="av">👨</div>
+          <div><b>Michael T. <i>✔</i></b>
+            <div class="stars">★★★★★</div>
+            <p>Harga bagus, layanan pelanggan ramah, dan proses retur sangat mudah. Sangat direkomendasikan!</p>
+          </div>
+        </div>
+        <div class="rev">
+          <div class="av">👩‍🦰</div>
+          <div><b>Priya K. <i>✔</i></b>
+            <div class="stars">★★★★★</div>
+            <p>Pilihan produknya lengkap. Saya bisa menemukan semuanya di satu tempat. Praktis sekali!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="news">
+      <div class="env">✉️</div>
+      <div>
+        <h2>Tetap Terhubung</h2>
+        <p>Dapatkan promo eksklusif, produk terbaru, dan inspirasi gaya langsung di inbox Anda.</p>
+      </div>
+      <form onsubmit="event.preventDefault();toast('Terima kasih! Anda sudah berlangganan.');this.reset()">
+        <div class="field"><input type="email" required placeholder="Masukkan alamat email Anda"
+            aria-label="Email"><button>Berlangganan</button></div>
+        <small>🛡️ Kami menjaga privasi Anda. Berhenti berlangganan kapan saja.</small>
+      </form>
+    </section>
+
+    <section class="panel perks">
+      <div class="perk"><span>🚚</span>
+        <div><b>Gratis Ongkir</b><small>Untuk belanja di atas Rp500.000</small></div>
+      </div>
+      <div class="perk"><span>🔄</span>
+        <div><b>Retur Mudah</b><small>Kebijakan retur 30 hari</small></div>
+      </div>
+      <div class="perk"><span>🔒</span>
+        <div><b>Pembayaran Aman</b><small>Checkout 100% aman</small></div>
+      </div>
+      <div class="perk"><span>🎧</span>
+        <div><b>Bantuan 24/7</b><small>Kami siap membantu</small></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div><a class="logo" href="#home"><span style="font-size:28px">🛍️</span><span>VIVA<small>LIVE
+                BETTER</small></span></a>
+          <p style="margin-top:12px;max-width:220px">Toko satu pintu untuk produk berkualitas di setiap kategori. Hidup
+            lebih baik bersama Viva.</p>
+        </div>
+        <div>
+          <h4>Belanja</h4>
+          <ul>
+            <li>Semua Kategori</li>
+            <li>Produk Baru</li>
+            <li>Terlaris</li>
+            <li>Promo</li>
+            <li>Kartu Hadiah</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Layanan Pelanggan</h4>
+          <ul>
+            <li>Lacak Pesanan</li>
+            <li>Retur &amp; Pengembalian Dana</li>
+            <li>Info Pengiriman</li>
+            <li>FAQ</li>
+            <li>Hubungi Kami</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Perusahaan</h4>
+          <ul>
+            <li>Tentang Kami</li>
+            <li>Karier</li>
+            <li>Blog</li>
+            <li>Program Afiliasi</li>
+            <li>Keberlanjutan</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Unduh Aplikasi</h4>
+          <p>Belanja di mana saja lewat aplikasi seluler kami.</p>
+          <div class="stores"><span>App Store</span><span>Google Play</span></div>
+        </div>
+      </div>
+      <div class="legal"><span>© 2026 Viva. Hak cipta dilindungi.</span><span>Kebijakan Privasi &nbsp;·&nbsp; Syarat
+          &amp; Ketentuan &nbsp;·&nbsp; Kebijakan Cookie</span><span>🇮🇩 Indonesia</span></div>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
